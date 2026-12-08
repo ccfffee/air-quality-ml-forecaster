@@ -1,11 +1,11 @@
-# Multi-Model Atmospheric Air Quality (AQI) Forecasting & Feature Engineering Benchmark
+# Predicting Tomorrow's AQI with Multi-Model Machine Learning
 
-An end-to-end machine learning benchmark in Python evaluating linear, bagging, and boosting architectures for 24-hour-ahead Air Quality Index (AQI) forecasting using meteorological, autoregressive, and atmospheric stagnation features.
+This project uses recent weather, pollution, and traffic data to predict the next day's Air Quality Index (AQI) and compares three different AI models to see which is the most accurate.
 
 ---
 
-## 1. Abstract & Motivation
-Short-term particulate matter spikes pose acute respiratory risks for student athletes and sensitive populations. Naive persistence models ($\hat{y}_{t+1} = y_t$) fail during rapid meteorological transitions, such as overnight thermal inversions or shifting wind dispersion. 
+## 1. Real World Application
+When wind stops blowing and temperatures rise, car exhaust gets trapped near the ground in a process called thermal inversion. If an asthmatic student
 
 This project investigates:
 1. Whether **domain-specific feature engineering** (rolling volatility windows, cyclical seasonal encodings, and physical stagnation ratios) improves predictive power over raw weather observations.
