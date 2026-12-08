@@ -11,7 +11,7 @@ Sudden spikes in particulate matter and Air Quality Index (AQI) affect student o
 * **Validation Split:** Chronological 80/20 train-test split to prevent data leakage from future dates.
 
 ## 3. Results & Visual Analysis
-![Model Results and Feature Importance](results_chart.png)
+![Model Results and Feature Importance](result_chart.png)
 
 | Metric | Naive Baseline (Tomorrow = Today) | Random Forest ML Model |
 | :--- | :--- | :--- |
