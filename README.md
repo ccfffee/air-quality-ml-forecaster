@@ -5,11 +5,21 @@ This project uses recent weather, pollution, and traffic data to predict the nex
 ---
 
 ## 1. Real World Application
-When wind stops blowing and temperatures rise, car exhaust gets trapped near the ground in a process called thermal inversion. If an asthmatic student
 
-This project investigates:
-1. Whether **domain-specific feature engineering** (rolling volatility windows, cyclical seasonal encodings, and physical stagnation ratios) improves predictive power over raw weather observations.
-2. How three distinct model architectures—**L2-Regularized Ridge Regression**, **Random Forest**, and **Gradient Boosted Decision Trees**—compare across out-of-sample test horizons using expanding-window time-series cross-validation.
+When wind stops blowing and temperatures rise, car exhaust gets trapped near the ground in a process called thermal inversion (shown below). If an asthmatic student assumes that tomorrow's air will be the same as today's, they will be caught off guard when pollution spikes overnight.
+
+![Thermal Inversion](thermal.png)
+
+The goal of this project is to determine:
+1. Whether weather patterns, traffic patterns, and multi-day pollution momentum improve predictive power over raw weather observations.
+
+2. How three different AI models compare across weather tests while growing the training window and testing their accuracy in the long term vs. short term.
+
+     a. Ridge Regression: Draws a linear formula from past training inputs to predict the future, while adding a penalty to prevent numbers from getting too big.
+   
+     b. Random Forest: Averages many decision trees on random slices of data or features for tricky, non-linear patterns.
+   
+     c. Gradient Boosted Decision Trees: Builds decision trees one after another, with each correcting the previous's mistake.
 
 ---
 
