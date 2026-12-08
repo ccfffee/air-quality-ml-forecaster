@@ -57,4 +57,4 @@ Standard $k$-fold cross-validation randomly shuffles observations, introducing *
 
 ## 6. Repository Structure & Reproducibility
 * `air_quality_forecaster.ipynb` — Full Python training, feature engineering, and diagnostic visualization notebook.
-* `results_chart.png` — 4-panel out-of-sample evaluation figure.
+* `result_chart.png` — 4-panel out-of-sample evaluation figure.
